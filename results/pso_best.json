@@ -1,0 +1,51 @@
+{
+  "algorithm": "PSO",
+  "best_fitness": 6.605088255393835e-09,
+  "best_seed": 1,
+  "components": {
+    "R1": 10702.08989735128,
+    "R2": 68194.70153444145,
+    "R3": 1000000.0,
+    "C1": 2.46966248549514e-10,
+    "C2": 1e-12,
+    "C3": 1.80625837705838e-12
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "F": 1.1446035108298463e-08,
+      "iterations": 6,
+      "time_s": 19.456123113632202
+    },
+    {
+      "seed": 1,
+      "F": 6.605088255393835e-09,
+      "iterations": 7,
+      "time_s": 22.71825623512268
+    },
+    {
+      "seed": 2,
+      "F": 1.547053981198014e-08,
+      "iterations": 7,
+      "time_s": 22.469027042388916
+    }
+  ],
+  "config": {
+    "pop_size": 100,
+    "stall_generations": 3,
+    "stall_tol": 1e-06,
+    "max_generations": 200,
+    "crossover_fraction": 0.8,
+    "mutation_rate": 0.2,
+    "mutation_scale": 0.1,
+    "tournament_size": 2,
+    "elite_fraction": 0.05,
+    "inertia_range": [
+      0.1,
+      1.1
+    ],
+    "c_cognitive": 1.49,
+    "c_social": 1.49,
+    "extra": {}
+  }
+}
